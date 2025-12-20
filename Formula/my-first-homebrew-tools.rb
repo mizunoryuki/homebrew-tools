@@ -1,8 +1,8 @@
 class MyFirstHomebrewTools < Formula
   desc "handmade original homebrew tools"
   homepage "https://github.com/mizunoryuki/my-first-homebrew-tools"
-  url "https://github.com/mizunoryuki/my-first-homebrew-tools/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "de7bd9563412bb2f0ed67bca1710ef074fed0781e457f9e24baa85aa611b39d3"
+  url "https://github.com/mizunoryuki/my-first-homebrew-tools/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "8d16088c436e547d5b2a3fa1d19115c4a093ec87d53f326c3a4fb812dfe130ab"
   license "MIT"
 
   depends_on "go" => :build
